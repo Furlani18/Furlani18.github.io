@@ -9,7 +9,7 @@ const CONFIG = {
   linkedin: "https://www.linkedin.com/in/gabriel-furlani-72727a30b/",
 
   // Coloque o PDF na pasta do portfólio com este nome ("" esconde o botão)
-  curriculo: "Currículo Gabriel Furlani.pdf.pdf",
+  curriculo: "Curriculo_Gabriel_Furlani (2).pdf",
 
   // Formulário de contato:
   // 1. Crie uma conta grátis em https://formspree.io e um novo form
@@ -53,7 +53,7 @@ const TRAJETORIA = [
       pt: "Entrei em Análise e Desenvolvimento de Sistemas e comecei pelos fundamentos: lógica, HTML, CSS e os primeiros passos com PHP e MySQL.",
       en: "Started my Systems Analysis and Development degree with the fundamentals: logic, HTML, CSS and my first steps with PHP and MySQL."
     },
-    projetos: ["mini-php"]
+    projetos: []
   },
   {
     periodo: "2025.2",
@@ -62,7 +62,7 @@ const TRAJETORIA = [
       pt: "Aprofundei em modelagem relacional e SQL, construindo sistemas completos de cadastro — inclusive em grupo.",
       en: "Went deeper into relational modeling and SQL, building complete CRUD systems — including team projects."
     },
-    projetos: ["crud-clientes", "autovenda"]
+    projetos: ["mini-php", "autovenda"]
   },
   {
     periodo: "2026.1",
@@ -78,9 +78,9 @@ const TRAJETORIA = [
     atual: true,
     titulo: { pt: "Agora", en: "Now" },
     texto: {
-      pt: "Estudando React com TypeScript, Node.js e tempo real com Socket.io — e criando jogos no navegador nas horas vagas.",
-      en: "Studying React with TypeScript, Node.js and real-time with Socket.io — and building browser games in my spare time."
+      pt: "Evoluindo o Mini Sistema até virar uma gestão completa com loja online e o FUTSTATS para a Copa 2026 e 10 campeonatos. Em paralelo, estudando React com TypeScript, Node.js e tempo real com Socket.io.",
+      en: "Growing the Mini Sistema into a full management app with an online store, and FUTSTATS into a site for the 2026 World Cup and 10 competitions. Alongside that, studying React with TypeScript, Node.js and real-time with Socket.io."
     },
-    projetos: ["draft-brasileirao"]
+    projetos: ["mini-php", "futstats", "draft-brasileirao"]
   }
 ];

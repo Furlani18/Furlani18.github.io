@@ -107,54 +107,35 @@ const PROJETOS = [
     imagens: ["img/regime-escolar-1.jpg"], repo: "https://github.com/Furlani18/regime-escolar", demo: "https://furlani18.github.io/regime-escolar/"
   },
   {
-    id: "crud-clientes",
-    nome: "Gestão de Clientes",
-    categoria: "sistema",
-    contexto: "Acadêmico · Grupo",
-    cor: "#06b6d4",
-    resumo: "CRUD temático de clientes em PHP/MySQL para Laboratório de Banco de Dados.",
-    descricao: "Sistema de gerenciamento de clientes desenvolvido em grupo para a disciplina de Laboratório de Banco de Dados, com operações completas de cadastro, consulta, edição e exclusão.",
-    destaques: [
-      "CRUD completo integrado ao MySQL",
-      "Interface temática",
-      "Trabalho em equipe"
-    ],
-    en: {
-      resumo: "Themed customer CRUD in PHP/MySQL for a Database Lab course.",
-      descricao: "Customer management system built as a team for the Database Lab course, with full create, read, update and delete operations.",
-      destaques: [
-        "Full CRUD backed by MySQL",
-        "Themed interface",
-        "Team project"
-      ]
-    },
-    tecnologias: ["PHP", "MySQL", "HTML", "CSS"],
-    imagens: [], repo: "", demo: ""
-  },
-  {
     id: "mini-php",
-    nome: "Mini Sistema PHP",
+    nome: "Mini Sistema de Gestão",
     categoria: "sistema",
-    contexto: "Estudo",
+    contexto: "Acadêmico",
     cor: "#8b5cf6",
-    resumo: "Cadastro, listagem e login de usuários com PHP e MySQL.",
-    descricao: "Sistema enxuto para praticar os fundamentos de PHP com banco de dados: cadastro de usuários, listagem e autenticação com sessão.",
+    resumo: "Gestão de clientes, produtos, pedidos e estoque em PHP + MySQL, com loja online pública.",
+    descricao: "Começou como um CRUD de clientes para a disciplina de Laboratório de Banco de Dados e foi crescendo até virar uma gestão completa: clientes, produtos, fornecedores, estoque, pedidos com parcelas e contas a receber, relatórios com exportação em CSV e uma loja online pública que joga os pedidos direto no sistema. PHP puro com PDO, sem framework, sobre MySQL/MariaDB.",
     destaques: [
-      "Cadastro e listagem de usuários",
-      "Login com sessões PHP",
-      "Persistência em MySQL local"
+      "Loja online com vitrine, carrinho limitado ao estoque e entrega com endereço pelo CEP (ViaCEP)",
+      "Pedidos e orçamentos, parcelas em até 12x, contas a receber e meta do mês",
+      "Estoque com histórico de movimentos, fornecedores e custo médio automático",
+      "Relatórios de faturamento e margem, busca global (Ctrl+K), lixeira e registro de atividades",
+      "Perfis admin/operador, bcrypt, CSRF, bloqueio após 5 tentativas e testes automatizados em PHP puro"
     ],
     en: {
-      resumo: "User sign-up, listing and login with PHP and MySQL.",
-      descricao: "A lean system to practice PHP fundamentals with a database: user sign-up, listing and session-based authentication.",
+      resumo: "Customer, product, order and inventory management in PHP + MySQL, with a public online store.",
+      descricao: "It started as a customer CRUD for my Database Lab course and kept growing into a full management app: customers, products, suppliers, inventory, orders with installments and receivables, reports with CSV export and a public online store that feeds orders straight into the system. Plain PHP with PDO, no framework, on MySQL/MariaDB.",
       destaques: [
-        "User sign-up and listing",
-        "Login with PHP sessions",
-        "Local MySQL persistence"
+        "Online store with catalog, stock-limited cart and delivery with ZIP-code address lookup (ViaCEP)",
+        "Orders and quotes, up to 12 installments, receivables and a monthly sales goal",
+        "Inventory with movement history, suppliers and automatic average cost",
+        "Revenue and margin reports, global search (Ctrl+K), recycle bin and activity log",
+        "Admin/operator roles, bcrypt, CSRF, lockout after 5 attempts and automated tests in plain PHP"
       ]
     },
-    tecnologias: ["PHP", "MySQL", "HTML", "CSS"],
-    imagens: [], repo: "https://github.com/Furlani18/Mini_Sistema", demo: ""
+    tecnologias: ["PHP", "MySQL", "PDO", "JavaScript", "HTML", "CSS"],
+    imagens: ["img/mini-sistema-1.jpg", "img/mini-sistema-2.jpg", "img/mini-sistema-3.jpg", "img/mini-sistema-4.jpg", "img/mini-sistema-5.jpg"],
+    repo: "https://github.com/Furlani18/Mini_Sistema", demo: "",
+    preview: "img/mini-sistema-preview.mp4"
   },
   {
     id: "prazo",
@@ -297,24 +278,28 @@ const PROJETOS = [
     contexto: "Portfólio",
     destaque: true,
     cor: "#10b981",
-    resumo: "Estatísticas de futebol inspiradas no SofaScore, com classificação dinâmica.",
-    descricao: "Site de estatísticas de futebol com partidas, times e tabela de classificação calculada automaticamente, além de painel administrativo com CRUD completo.",
+    resumo: "Estatísticas da Copa do Mundo 2026 e de 10 campeonatos, inspirado no SofaScore.",
+    descricao: "Site de estatísticas da Copa do Mundo 2026 e de campeonatos de clubes (Brasileirão, Libertadores, Champions e as grandes ligas europeias), com 159 clubes e 4.519 jogadores reais. Classificação calculada pelos placares com os critérios de desempate da FIFA, chaveamento do mata-mata, simulador com probabilidades e painel administrativo — tudo em JavaScript puro, com Supabase opcional para dados na nuvem.",
     destaques: [
-      "Tabela de classificação dinâmica",
-      "CRUD admin de times e partidas",
-      "Layout inspirado no SofaScore"
+      "10 campeonatos: pontos corridos com zonas, fase de liga da Champions e mata-mata com ida e volta",
+      "Desempate oficial da FIFA, ranking dos terceiros e chaveamento dos 32avos à final",
+      "Probabilidades por Monte Carlo: 10 mil simulações (Elo + Poisson) por campeonato",
+      "Gráficos em SVG próprio, comparador de times, \"reviver ao vivo\" e bolão entre amigos",
+      "Testes automatizados com node:test e Supabase opcional para contas e bolão online"
     ],
     en: {
-      resumo: "SofaScore-inspired football stats with a live-calculated league table.",
-      descricao: "Football statistics website with matches, teams and an automatically calculated league table, plus an admin panel with full CRUD.",
+      resumo: "Stats for the 2026 World Cup and 10 competitions, inspired by SofaScore.",
+      descricao: "Statistics website for the 2026 World Cup and club competitions (Brasileirão, Libertadores, Champions League and the top European leagues), with 159 real clubs and 4,519 players. Standings calculated from scores using FIFA tiebreakers, a knockout bracket, a simulator with probabilities and an admin panel — all in plain JavaScript, with optional Supabase for cloud data.",
       destaques: [
-        "Dynamic league table",
-        "Admin CRUD for teams and matches",
-        "SofaScore-inspired layout"
+        "10 competitions: league tables with zones, the Champions League league phase and two-legged knockouts",
+        "Official FIFA tiebreakers, best third-placed teams and the bracket from the round of 32 to the final",
+        "Monte Carlo probabilities: 10,000 simulations (Elo + Poisson) per competition",
+        "Custom SVG charts, team comparison, \"relive it live\" replays and a prediction pool with friends",
+        "Automated tests with node:test and optional Supabase for accounts and an online pool"
       ]
     },
-    tecnologias: ["HTML", "CSS", "JavaScript", "localStorage"],
-    imagens: ["img/futstats-1.jpg"], repo: "https://github.com/Furlani18/futstats", demo: "https://furlani18.github.io/futstats/",
+    tecnologias: ["JavaScript", "HTML", "CSS", "localStorage", "Supabase", "SVG"],
+    imagens: ["img/futstats-1.jpg", "img/futstats-2.jpg", "img/futstats-3.jpg", "img/futstats-4.jpg", "img/futstats-5.jpg"], repo: "https://github.com/Furlani18/futstats", demo: "https://furlani18.github.io/futstats/",
     preview: "img/futstats-preview.mp4"
   },
   {
