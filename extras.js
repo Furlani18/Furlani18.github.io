@@ -161,8 +161,8 @@ const COMANDOS = {
     escrever(lista.map(([c, d]) => `<span class="term__cmd">${c.padEnd(16, " ").replace(/ /g, "&nbsp;")}</span>${d}`).join("<br>"));
   },
   whoami: () => escrever(tt(
-    "Gabriel — estudante do 4º semestre de ADS. Gosto do sistema inteiro: banco, back-end e front. Disponível para estágio.",
-    "Gabriel — 4th-semester Systems Analysis student. I like the whole system: database, back-end and front-end. Open to internships."
+    "Gabriel — Desenvolvedor Júnior na Gesistec (Oracle APEX e PL/SQL) e estudante do 4º semestre de ADS. Gosto do sistema inteiro: banco, back-end e front. Aberto a oportunidades.",
+    "Gabriel — Junior Developer at Gesistec (Oracle APEX and PL/SQL) and 4th-semester Systems Analysis student. I like the whole system: database, back-end and front-end. Open to opportunities."
   )),
   ls: () => escrever(PROJETOS.map(p => `<span class="term__cmd" style="color:${p.cor}">${p.id.padEnd(20, " ").replace(/ /g, "&nbsp;")}</span>${p.nome}`).join("<br>")),
   open: args => {

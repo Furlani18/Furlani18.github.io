@@ -18,11 +18,11 @@ const I18N = {
     "theme.dark": "Ativar tema escuro",
     "lang.switch": "Switch to English",
 
-    "hero.status": "Disponível para estágio",
+    "hero.status": "Dev Júnior · aberto a oportunidades",
     "hero.tag": "> olá, mundo_",
     "hero.title": 'Eu sou <span class="accent">Gabriel</span>,<br>e eu construo',
     "hero.words": ["sistemas.", "sites.", "jogos.", "APIs.", "bancos de dados."],
-    "hero.subtitle": "Estudante de Análise e Desenvolvimento de Sistemas. Transformo ideias em sistemas, sites e jogos — do banco de dados até a última animação da tela.",
+    "hero.subtitle": "Desenvolvedor Júnior e estudante de Análise e Desenvolvimento de Sistemas. Transformo ideias em sistemas, sites e jogos — do banco de dados até a última animação da tela.",
     "hero.ver": "Ver projetos",
     "hero.falar": "Falar comigo",
     "cv": "Baixar currículo",
@@ -32,10 +32,10 @@ const I18N = {
     "stats.sem": "semestre ADS",
 
     "sobre.titulo": "Sobre mim",
-    "sobre.p1": "Estou no 4º semestre de <strong>Análise e Desenvolvimento de Sistemas</strong> e desenvolvo projetos tanto para a faculdade quanto por conta própria. Gosto de entender o sistema inteiro: modelar o banco, escrever o back-end e caprichar no front.",
+    "sobre.p1": "Sou <strong>Desenvolvedor Júnior na Gesistec</strong>, onde crio aplicações corporativas em Oracle APEX e PL/SQL, e estou no 4º semestre de <strong>Análise e Desenvolvimento de Sistemas</strong> na Fatec Taquaritinga. Além do trabalho, desenvolvo projetos para a faculdade e por conta própria. Gosto de entender o sistema inteiro: modelar o banco, escrever o back-end e caprichar no front.",
     "sobre.p2": "Meus projetos seguem uma arquitetura que venho refinando: camada de dados compartilhada, portais público e administrativo separados, autenticação por sessão e código organizado em arquivos independentes.",
     "sobre.p3": "Fora dos trabalhos acadêmicos, me divirto criando jogos no navegador e ferramentas ligadas a futebol.",
-    "sobre.code": '<span class="c-key">const</span> gabriel = {\n  curso: <span class="c-str">"ADS"</span>,\n  semestre: <span class="c-num">4</span>,\n  foco: [<span class="c-str">"Full Stack"</span>, <span class="c-str">"Banco de Dados"</span>],\n  curte: [<span class="c-str">"futebol"</span>, <span class="c-str">"games"</span>],\n  disponivel: <span class="c-key">true</span>\n};',
+    "sobre.code": '<span class="c-key">const</span> gabriel = {\n  cargo: <span class="c-str">"Dev Júnior @ Gesistec"</span>,\n  curso: <span class="c-str">"ADS"</span>,\n  semestre: <span class="c-num">4</span>,\n  foco: [<span class="c-str">"Full Stack"</span>, <span class="c-str">"Oracle APEX"</span>, <span class="c-str">"PL/SQL"</span>],\n  curte: [<span class="c-str">"futebol"</span>, <span class="c-str">"games"</span>],\n  disponivel: <span class="c-key">true</span>\n};',
 
     "proj.titulo": "Projetos",
     "proj.destaque": "Em destaque",
@@ -65,7 +65,7 @@ const I18N = {
 
     "contato.titulo": "Contato",
     "contato.h": "Vamos construir algo juntos?",
-    "contato.p": "Estou aberto a estágio, freelas e projetos colaborativos. Me mande uma mensagem pelo formulário ou pelos links abaixo.",
+    "contato.p": "Estou aberto a novas oportunidades, freelas e projetos colaborativos. Me mande uma mensagem pelo formulário ou pelos links abaixo.",
     "form.nome": "Nome",
     "form.email": "Seu e-mail",
     "form.msg": "Mensagem",
@@ -124,11 +124,11 @@ const I18N = {
     "theme.dark": "Switch to dark theme",
     "lang.switch": "Mudar para português",
 
-    "hero.status": "Open to internships",
+    "hero.status": "Junior Dev · open to opportunities",
     "hero.tag": "> hello, world_",
     "hero.title": 'I\'m <span class="accent">Gabriel</span>,<br>and I build',
     "hero.words": ["systems.", "websites.", "games.", "APIs.", "databases."],
-    "hero.subtitle": "Systems Analysis and Development student. I turn ideas into systems, websites and games — from the database to the last on-screen animation.",
+    "hero.subtitle": "Junior developer and Systems Analysis and Development student. I turn ideas into systems, websites and games — from the database to the last on-screen animation.",
     "hero.ver": "See projects",
     "hero.falar": "Get in touch",
     "cv": "Download résumé",
@@ -138,10 +138,10 @@ const I18N = {
     "stats.sem": "semester (ADS)",
 
     "sobre.titulo": "About me",
-    "sobre.p1": "I'm in the 4th semester of <strong>Systems Analysis and Development</strong> and I build projects both for college and on my own. I like understanding the whole system: modeling the database, writing the back-end and polishing the front-end.",
+    "sobre.p1": "I'm a <strong>Junior Developer at Gesistec</strong>, building enterprise applications with Oracle APEX and PL/SQL, and a 4th-semester <strong>Systems Analysis and Development</strong> student at Fatec Taquaritinga. Beyond work, I build projects for college and on my own. I like understanding the whole system: modeling the database, writing the back-end and polishing the front-end.",
     "sobre.p2": "My projects follow an architecture I keep refining: a shared data layer, separate public and admin portals, session-based authentication and code organized into independent files.",
     "sobre.p3": "Outside of coursework, I have fun building browser games and football-related tools.",
-    "sobre.code": '<span class="c-key">const</span> gabriel = {\n  degree: <span class="c-str">"ADS"</span>,\n  semester: <span class="c-num">4</span>,\n  focus: [<span class="c-str">"Full Stack"</span>, <span class="c-str">"Databases"</span>],\n  likes: [<span class="c-str">"football"</span>, <span class="c-str">"games"</span>],\n  available: <span class="c-key">true</span>\n};',
+    "sobre.code": '<span class="c-key">const</span> gabriel = {\n  role: <span class="c-str">"Junior Dev @ Gesistec"</span>,\n  degree: <span class="c-str">"ADS"</span>,\n  semester: <span class="c-num">4</span>,\n  focus: [<span class="c-str">"Full Stack"</span>, <span class="c-str">"Oracle APEX"</span>, <span class="c-str">"PL/SQL"</span>],\n  likes: [<span class="c-str">"football"</span>, <span class="c-str">"games"</span>],\n  available: <span class="c-key">true</span>\n};',
 
     "proj.titulo": "Projects",
     "proj.destaque": "Featured",
@@ -171,7 +171,7 @@ const I18N = {
 
     "contato.titulo": "Contact",
     "contato.h": "Let's build something together?",
-    "contato.p": "I'm open to internships, freelance work and collaborative projects. Send me a message through the form or the links below.",
+    "contato.p": "I'm open to new opportunities, freelance work and collaborative projects. Send me a message through the form or the links below.",
     "form.nome": "Name",
     "form.email": "Your email",
     "form.msg": "Message",

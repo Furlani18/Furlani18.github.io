@@ -527,6 +527,8 @@ function configurarContato() {
   $$(".js-cv").forEach(a => {
     a.hidden = !CONFIG.curriculo;
     a.href = CONFIG.curriculo;
+    // Nome do arquivo baixado, independente do nome na pasta (ex: "_3", "(2)")
+    a.download = "Curriculo_Gabriel_Furlani.pdf";
   });
 
   const form = $("#contactForm");

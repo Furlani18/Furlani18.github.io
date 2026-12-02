@@ -78,8 +78,8 @@ const TRAJETORIA = [
     atual: true,
     titulo: { pt: "Agora", en: "Now" },
     texto: {
-      pt: "Evoluindo o Mini Sistema até virar uma gestão completa com loja online e o FUTSTATS para a Copa 2026 e 10 campeonatos. Em paralelo, estudando React com TypeScript, Node.js e tempo real com Socket.io.",
-      en: "Growing the Mini Sistema into a full management app with an online store, and FUTSTATS into a site for the 2026 World Cup and 10 competitions. Alongside that, studying React with TypeScript, Node.js and real-time with Socket.io."
+      pt: "Trabalhando como Desenvolvedor Júnior na Gesistec com Oracle APEX e PL/SQL, evoluindo o Mini Sistema até virar uma gestão completa com loja online e o FUTSTATS para a Copa 2026 e 10 campeonatos. Em paralelo, estudando React com TypeScript, Node.js e tempo real com Socket.io.",
+      en: "Working as a Junior Developer at Gesistec with Oracle APEX and PL/SQL, growing the Mini Sistema into a full management app with an online store, and FUTSTATS into a site for the 2026 World Cup and 10 competitions. Alongside that, studying React with TypeScript, Node.js and real-time with Socket.io."
     },
     projetos: ["mini-php", "futstats", "draft-brasileirao"]
   }
