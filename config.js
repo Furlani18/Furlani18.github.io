@@ -9,7 +9,7 @@ const CONFIG = {
   linkedin: "https://www.linkedin.com/in/gabriel-furlani-72727a30b/",
 
   // Coloque o PDF na pasta do portfólio com este nome ("" esconde o botão)
-  curriculo: "Curriculo_Gabriel_Furlani (2).pdf",
+  curriculo: "Curriculo_Gabriel_Furlani_3.pdf",
 
   // Formulário de contato:
   // 1. Crie uma conta grátis em https://formspree.io e um novo form
